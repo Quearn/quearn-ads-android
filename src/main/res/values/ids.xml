@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- View tag keys: the picture a QuearnImage is loading into an ImageView, so a recycled view never shows an old one. -->
+    <item name="quearn_ads_image_url" type="id" />
+</resources>

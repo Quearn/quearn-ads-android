@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quearn_ads_ad">Ad</string>
+    <string name="quearn_ads_by">Ads by Quearn</string>
+    <string name="quearn_ads_about">Ad. Ads by Quearn: about this ad</string>
+    <string name="quearn_ads_test">Test ad</string>
+    <string name="quearn_ads_close">Close ad</string>
+    <string name="quearn_ads_close_in">Close ad in %1$d seconds</string>
+    <string name="quearn_ads_reward_in">Reward in %1$ds</string>
+    <string name="quearn_ads_reward_unavailable">Reward unavailable</string>
+    <string name="quearn_ads_continue">Continue</string>
+    <string name="quearn_ads_sound">Sound</string>
+    <string name="quearn_ads_leave_title">Leave without your reward?</string>
+    <string name="quearn_ads_leave_body">Watch %1$d more seconds to get it.</string>
+    <string name="quearn_ads_keep">Keep watching</string>
+    <string name="quearn_ads_leave">Leave</string>
+    <string name="quearn_ads_learn_more">Learn more</string>
+    <string name="quearn_ads_reward_earned">Reward earned</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- QuearnBannerView in layout XML: app:quearnAdUnitId, app:quearnAdSize, app:quearnAutoLoad. -->
+    <declare-styleable name="QuearnBannerView">
+        <attr name="quearnAdUnitId" format="string" />
+        <attr name="quearnAdSize" format="enum">
+            <enum name="size_320_50" value="0" />
+            <enum name="size_320_100" value="1" />
+            <enum name="size_300_250" value="2" />
+            <enum name="size_728_90" value="3" />
+            <enum name="size_300_600" value="4" />
+            <enum name="size_970_250" value="5" />
+            <enum name="adaptive" value="6" />
+        </attr>
+        <attr name="quearnAutoLoad" format="boolean" />
+    </declare-styleable>
+</resources>

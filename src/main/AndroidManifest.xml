@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <!-- The full-screen player for interstitial and rewarded ads. It handles rotation itself, so an ad is never
+             restarted halfway. -->
+        <activity
+            android:name="com.quearn.ads.QuearnAdActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:theme="@style/Theme.QuearnAds.FullScreen" />
+    </application>
+</manifest>
